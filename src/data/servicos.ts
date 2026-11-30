@@ -77,7 +77,7 @@ export const servicos: Servico[] = [
     whatsappMsg: "Olá! Gostaria de um orçamento de vistoria de imóvel.",
   },
   {
-    slug: "locacao-sem-administracao",
+    slug: "contrato-de-locacao",
     icon: KeyRound,
     nome: "Contrato de locação",
     resumo: "Já tem inquilino ou quer alugar por conta própria? Fazemos análise do inquilino, contrato e vistoria.",

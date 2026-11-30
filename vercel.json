@@ -11,6 +11,11 @@
       ],
       "destination": "/casas-para-alugar-vargem-grande-do-sul",
       "permanent": true
+    },
+    {
+      "source": "/locacao-sem-administracao",
+      "destination": "/contrato-de-locacao",
+      "permanent": true
     }
   ],
   "rewrites": [
