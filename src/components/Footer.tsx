@@ -28,7 +28,7 @@ export function Footer() {
                 { label: "Serviços", to: "/servicos" },
                 { label: "Laudo de avaliação", to: "/avaliacao" },
                 { label: "Vistoria de imóvel", to: "/vistoria-de-imovel" },
-                { label: "Contrato de locação", to: "/locacao-sem-administracao" },
+                { label: "Contrato de locação", to: "/contrato-de-locacao" },
                 { label: "Sobre nós", to: "/sobre" },
                 { label: "Contato", to: "/contato" },
               ].map((link) => (

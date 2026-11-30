@@ -13,7 +13,7 @@ const SITE = "https://www.novaimobiliariavgs.com.br";
 const SERVICOS = [
   "/servicos",
   "/vistoria-de-imovel",
-  "/locacao-sem-administracao",
+  "/contrato-de-locacao",
   "/imovel-herdado",
   "/regularizacao-de-imovel",
   "/imoveis-de-leilao",
