@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { FileText, ClipboardCheck, KeyRound, ScrollText, FileCheck2, Gavel } from "lucide-react";
+import { FileText, ClipboardCheck, KeyRound, ScrollText, FileCheck2, Gavel, HandCoins } from "lucide-react";
 
 /** Cidades atendidas nos serviços (sede em Vargem Grande do Sul). */
 export const CIDADES = [
@@ -107,6 +107,38 @@ export const servicos: Servico[] = [
       { q: "Posso mudar para a administração completa depois?", a: "Sim. Se preferir, passamos a administrar o imóvel a qualquer momento." },
     ],
     whatsappMsg: "Olá! Quero fazer o contrato de locação do meu imóvel.",
+  },
+  {
+    slug: "cobranca-de-aluguel-atrasado",
+    icon: HandCoins,
+    nome: "Aluguel atrasado",
+    resumo: "Inquilino não paga? Notificação, cobrança e acordo para receber o aluguel em atraso.",
+    seoTitle: "Inquilino Não Paga Aluguel? Cobrança em Vargem Grande do Sul",
+    seoDescription:
+      "Inquilino com aluguel atrasado? Em Vargem Grande do Sul e região, fazemos notificação extrajudicial, cobrança e acordo para você receber. Atendimento digital.",
+    h1: "Inquilino Não Paga o Aluguel? Cobrança de Aluguel Atrasado em Vargem Grande do Sul e Região",
+    intro:
+      "Para o proprietário que está com o aluguel atrasado e não sabe por onde começar. Fazemos a notificação extrajudicial do inquilino e do fiador, a cobrança e a negociação do atraso, e formalizamos o acordo por escrito. Atendemos também quem alugou por conta própria, sem administração da Nova, e imóveis em outras cidades, com atendimento digital.",
+    paraQuem: [
+      "Notificação extrajudicial do inquilino e do fiador",
+      "Cobrança e negociação do aluguel em atraso",
+      "Acordo de pagamento por escrito, com prazos e valores claros",
+      "Notificação para desocupação do imóvel, quando for o caso",
+    ],
+    passos: [
+      { title: "Conte o que está acontecendo", desc: "Pelo WhatsApp, você envia o contrato e diz há quanto tempo o aluguel está atrasado." },
+      { title: "Notificação e cobrança", desc: "Notificamos o inquilino e o fiador e negociamos o pagamento do atraso." },
+      { title: "Acordo ou próximo passo", desc: "Se houver acordo, ele é formalizado por escrito. Se não houver, orientamos sobre as medidas cabíveis." },
+    ],
+    faq: [
+      { q: "O inquilino não paga o aluguel. O que fazer primeiro?", a: "O primeiro passo costuma ser notificar formalmente o inquilino e o fiador, com o valor em atraso e um prazo para pagamento. A notificação por escrito registra a cobrança e muitas vezes já resolve o problema." },
+      { q: "Vocês atendem quem alugou sem imobiliária?", a: "Sim. Atendemos o proprietário que alugou por conta própria, com ou sem administração da Nova." },
+      { q: "Atendem imóveis fora de Vargem Grande do Sul?", a: `Sim. O atendimento pode ser todo digital. Na região, atendemos ${CIDADES_TEXTO}.` },
+      { q: "E se o inquilino não pagar nem sair do imóvel?", a: "Quando a cobrança extrajudicial não resolve, o caso pode exigir medida judicial, como a ação de despejo, que é conduzida por advogado habilitado." },
+      { q: "Quanto custa?", a: "O valor é sob consulta e depende do caso. Chame no WhatsApp que explicamos sem compromisso." },
+    ],
+    whatsappMsg: "Olá! Estou com aluguel atrasado e gostaria de ajuda para cobrar o inquilino.",
+    nota: "Medidas judiciais, como ação de despejo e cobrança na Justiça, são atos que exigem advogado e são conduzidas por profissional habilitado.",
   },
   {
     slug: "imovel-herdado",

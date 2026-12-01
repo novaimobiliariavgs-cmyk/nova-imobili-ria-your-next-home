@@ -14,6 +14,7 @@ const SERVICOS = [
   "/servicos",
   "/vistoria-de-imovel",
   "/contrato-de-locacao",
+  "/cobranca-de-aluguel-atrasado",
   "/imovel-herdado",
   "/regularizacao-de-imovel",
   "/imoveis-de-leilao",

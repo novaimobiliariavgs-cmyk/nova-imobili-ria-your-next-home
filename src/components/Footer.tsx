@@ -29,6 +29,7 @@ export function Footer() {
                 { label: "Laudo de avaliação", to: "/avaliacao" },
                 { label: "Vistoria de imóvel", to: "/vistoria-de-imovel" },
                 { label: "Contrato de locação", to: "/contrato-de-locacao" },
+                { label: "Aluguel atrasado", to: "/cobranca-de-aluguel-atrasado" },
                 { label: "Sobre nós", to: "/sobre" },
                 { label: "Contato", to: "/contato" },
               ].map((link) => (
