@@ -1,6 +1,7 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { trackPageView } from "@/lib/tracking";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Header } from "@/components/Header";
@@ -31,8 +32,11 @@ import ResetPassword from "./pages/admin/ResetPassword";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
+  const primeira = useRef(true);
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+    if (primeira.current) primeira.current = false;
+    else trackPageView();
   }, [pathname]);
   return null;
 }

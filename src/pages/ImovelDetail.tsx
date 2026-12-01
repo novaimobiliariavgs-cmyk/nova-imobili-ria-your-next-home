@@ -1,4 +1,5 @@
 import { useSEO } from "@/hooks/useSEO";
+import { origemLead, trackEvent } from "@/lib/tracking";
 import { useParams, Link } from "react-router-dom";
 import { Bed, Bath, Car, Maximize, MapPin, ArrowLeft, MessageCircle, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -111,8 +112,9 @@ export default function ImovelDetailPage() {
       await createLead.mutateAsync({
         nome: form.nome, telefone: form.telefone, email: form.email || null,
         tipo: "comprador", imovel_codigo: imovel.codigo,
-        mensagem: form.mensagem || null, origem: "formulario",
+        mensagem: form.mensagem || null, origem: origemLead(),
       });
+      trackEvent("lead");
       toast.success("Interesse enviado! Entraremos em contato em breve.");
       setForm({ nome: "", telefone: "", email: "", mensagem: "" });
     } catch {

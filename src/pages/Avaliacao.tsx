@@ -1,4 +1,5 @@
 import { useSEO } from "@/hooks/useSEO";
+import { origemLead, trackEvent } from "@/lib/tracking";
 import { useState } from "react";
 import {
   ScrollText, Users, Gavel, KeyRound, Receipt, Handshake, Landmark, Building2,
@@ -56,9 +57,10 @@ export default function AvaliacaoPage() {
     try {
       await createLead.mutateAsync({
         nome: form.nome, telefone: form.telefone,
-        tipo: "avaliacao", origem: "formulario",
+        tipo: "avaliacao", origem: origemLead(),
         mensagem: `Laudo de avaliação. Finalidade: ${form.finalidade || "N/A"}, Imóvel: ${form.tipo || "N/A"}, Cidade: ${form.cidade || "N/A"}. ${form.mensagem}`.trim(),
       });
+      trackEvent("lead");
       toast.success("Pedido enviado! Entraremos em contato com o orçamento.");
       setForm({ nome: "", telefone: "", finalidade: "", tipo: "", cidade: "", mensagem: "" });
     } catch {

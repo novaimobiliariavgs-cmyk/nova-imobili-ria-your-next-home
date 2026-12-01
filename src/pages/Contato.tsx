@@ -1,4 +1,5 @@
 import { useSEO } from "@/hooks/useSEO";
+import { origemLead, trackEvent } from "@/lib/tracking";
 import { useState } from "react";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -29,8 +30,9 @@ export default function ContatoPage() {
       await createLead.mutateAsync({
         nome: form.nome, telefone: form.telefone,
         email: form.email || null, tipo: "comprador",
-        mensagem: form.mensagem || null, origem: "formulario",
+        mensagem: form.mensagem || null, origem: origemLead(),
       });
+      trackEvent("lead");
       toast.success("Mensagem enviada! Retornaremos em breve.");
       setForm({ nome: "", telefone: "", email: "", mensagem: "" });
     } catch {
