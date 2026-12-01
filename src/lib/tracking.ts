@@ -4,8 +4,7 @@
  * - Guarda a origem da visita (utm_source/utm_medium/utm_campaign, gclid, fbclid) na primeira página
  *   acessada, para saber depois se o contato veio de anúncio.
  * - Conta cliques no WhatsApp e envios de formulário no Google Analytics 4 e no Pixel do Meta,
- *   quando os IDs estiverem configurados (VITE_GA_ID e VITE_META_PIXEL_ID na Vercel).
- *   Sem os IDs, nada é carregado e o site funciona igual.
+ *   O GA4 já vem com o ID da Nova; o Pixel só carrega quando VITE_META_PIXEL_ID estiver na Vercel.
  */
 
 const KEY = "nova_origem";
@@ -119,7 +118,8 @@ export function initTracking() {
   if (typeof window === "undefined") return;
   capturarOrigem();
 
-  const ga = import.meta.env.VITE_GA_ID as string | undefined;
+  // ID público do GA4 da Nova (propriedade "Nova Imobiliária"); pode ser trocado por VITE_GA_ID na Vercel.
+  const ga = (import.meta.env.VITE_GA_ID as string | undefined) || "G-WDHZE5JJNR";
   const pixel = import.meta.env.VITE_META_PIXEL_ID as string | undefined;
   if (ga) carregarGA(ga);
   if (pixel) carregarPixel(pixel);
