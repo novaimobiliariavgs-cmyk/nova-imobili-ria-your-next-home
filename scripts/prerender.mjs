@@ -77,6 +77,7 @@ function sitemap(imoveis) {
     ["/", "weekly", "1.0"],
     ["/casas-para-alugar-vargem-grande-do-sul", "weekly", "0.9"],
     ["/imoveis?finalidade=venda", "daily", "0.9"],
+    ["/casas-a-venda-vargem-grande-do-sul", "daily", "0.9"],
     ["/imoveis", "daily", "0.8"],
     ["/anuncie", "monthly", "0.8"],
     ["/avaliacao", "monthly", "0.9"],
@@ -139,6 +140,11 @@ async function main() {
     { url: "/contato", out: "contato/index.html", seed: [] },
     { url: "/imoveis", out: "_pre/imoveis-todos/index.html", seed: [[["imoveis", { sort: "recentes" }], imoveis]] },
     { url: "/casas-para-alugar-vargem-grande-do-sul", out: "casas-para-alugar-vargem-grande-do-sul/index.html", seed: [] },
+    {
+      url: "/casas-a-venda-vargem-grande-do-sul",
+      out: "casas-a-venda-vargem-grande-do-sul/index.html",
+      seed: [[["imoveis", { finalidade: "venda", tipo: "casa", status: "ativo" }], imoveis.filter((i) => i.finalidade === "venda" && i.tipo === "casa" && i.status === "ativo")]],
+    },
     {
       url: "/imoveis?finalidade=venda",
       out: "_pre/imoveis-venda/index.html",

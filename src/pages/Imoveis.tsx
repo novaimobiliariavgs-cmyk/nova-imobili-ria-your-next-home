@@ -1,6 +1,6 @@
 import { useSEO } from "@/hooks/useSEO";
 import { useState, useMemo } from "react";
-import { Navigate, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import { Search, ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PropertyCard } from "@/components/PropertyCard";
@@ -165,6 +165,11 @@ export default function ImoveisPage() {
 
           <div className="flex-1">
             <div className="mb-6"><AluguelFaixa /></div>
+            {finalidade === "venda" && (
+              <p className="text-sm text-muted-foreground mb-4">
+                Procurando casa? Veja só as <Link to="/casas-a-venda-vargem-grande-do-sul" className="text-accent underline">casas à venda em Vargem Grande do Sul</Link>.
+              </p>
+            )}
             <div className="flex items-center justify-between mb-6">
               <p className="text-sm text-muted-foreground">{imoveis.length} imóvel(is) encontrado(s)</p>
               <select value={sort} onChange={(e) => setFilter("sort", e.target.value)} className="h-9 rounded-lg border border-input bg-background px-3 text-sm">
