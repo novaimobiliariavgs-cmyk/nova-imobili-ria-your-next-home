@@ -14,6 +14,7 @@ import Imoveis from "./pages/Imoveis";
 import ImovelDetail from "./pages/ImovelDetail";
 import Anuncie from "./pages/Anuncie";
 import Avaliacao from "./pages/Avaliacao";
+import CasasVenda from "./pages/CasasVenda";
 import Aluguel from "./pages/Aluguel";
 import Sobre from "./pages/Sobre";
 import Contato from "./pages/Contato";
@@ -64,6 +65,7 @@ function PublicLayout() {
           <Route path="/anuncie" element={<Anuncie />} />
           <Route path="/avaliacao" element={<Avaliacao />} />
           <Route path="/casas-para-alugar-vargem-grande-do-sul" element={<Aluguel />} />
+          <Route path="/casas-a-venda-vargem-grande-do-sul" element={<CasasVenda />} />
           <Route path="/servicos" element={<Servicos />} />
           {servicos.map((s) => (
             <Route key={s.slug} path={`/${s.slug}`} element={<ServicoPage slug={s.slug} />} />

@@ -191,7 +191,7 @@ export default function AluguelPage() {
               </a>
             </Button>
             <p className="text-sm text-muted-foreground mt-3">
-              Quer comprar? Veja os <Link to="/imoveis?finalidade=venda" className="text-accent underline">imóveis à venda</Link>.
+              Quer comprar? Veja as <Link to="/casas-a-venda-vargem-grande-do-sul" className="text-accent underline">casas à venda em Vargem Grande do Sul</Link>.
             </p>
           </div>
         </div>

@@ -23,6 +23,7 @@ export function Footer() {
               {[
                 { label: "Início", to: "/" },
                 { label: "Imóveis à venda", to: "/imoveis?finalidade=venda" },
+                { label: "Casas à venda", to: "/casas-a-venda-vargem-grande-do-sul" },
                 { label: "Imóveis para alugar", to: "/casas-para-alugar-vargem-grande-do-sul" },
                 { label: "Anuncie seu imóvel", to: "/anuncie" },
                 { label: "Serviços", to: "/servicos" },
